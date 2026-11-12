@@ -49,15 +49,4 @@
 | **DigiPratibha** | A no-code portfolio builder where people create and manage their own portfolios. Built for a hackathon. | HTML, CSS, JavaScript, Node.js, Express | [Code](https://github.com/manpreetkaur80/digipratibha---a-no-code-portfolio-builder-) |
 | **React mini projects** | Weather app, to-do list, quiz app, users manager and login form, built to practise one React idea at a time. | React, JavaScript | [Code](https://github.com/manpreetkaur80/React-project) |
 
-## GitHub stats
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=manpreetkaur80&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manpreetkaur80&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages">
-</p>
-
----
-
-<p align="center">
-  Thanks for stopping by. If you have an internship or a project in mind, I'd love to hear from you.
-</p>
