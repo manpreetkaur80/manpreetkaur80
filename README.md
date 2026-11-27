@@ -163,14 +163,7 @@ A weather app, to-do list, quiz app, users manager and login form, each made to 
 - 🤝 Societal Intern at Udayan Care: 12 sessions across 20 schools, reaching 462 girls
 - 🗣️ I speak English, Hindi, Gujarati and Punjabi
 
-## 📊 GitHub stats
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=manpreetkaur80&show_icons=true&hide_border=true&bg_color=1D1816&title_color=E39A7E&text_color=F6EFE7&icon_color=E39A7E" alt="GitHub stats">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manpreetkaur80&layout=compact&hide_border=true&bg_color=1D1816&title_color=E39A7E&text_color=F6EFE7" alt="Top languages">
-</p>
-
----
 
 <div align="center">
 
