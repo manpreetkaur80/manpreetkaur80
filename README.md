@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:1D1816,55:6B2F20,100:E39A7E&text=Manpreet%20Kaur%20Sandhu&fontColor=F6EFE7&fontSize=52&fontAlignY=38&desc=Full-stack%20developer%20%C2%B7%20Ahmedabad%2C%20India&descSize=18&descAlignY=58&animation=fadeIn" alt="Manpreet Kaur Sandhu" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:2A0F2E,55:7A2155,100:FF7A6B&text=Manpreet%20Kaur%20Sandhu&fontColor=FFF1EC&fontSize=52&fontAlignY=38&desc=Full-stack%20developer%20%C2%B7%20Ahmedabad%2C%20India&descSize=18&descAlignY=58&animation=fadeIn" alt="Manpreet Kaur Sandhu" width="100%" />
 
 <a href="https://portfolio-ten-nu-2uwm7xitch.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=600&size=26&duration=3200&pause=900&color=E39A7E&center=true&vCenter=true&width=700&lines=Full-stack+MERN+developer;Computer+engineering+student+in+Ahmedabad;Building+real-time%2C+payment+and+AI+powered+apps;Open+to+internships" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=600&size=26&duration=3200&pause=900&color=FF9D8F&center=true&vCenter=true&width=700&lines=Full-stack+MERN+developer;Computer+engineering+student+in+Ahmedabad;Building+real-time%2C+payment+and+AI+powered+apps;Open+to+internships" alt="Typing intro" />
 </a>
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/%E2%9C%A6%20PORTFOLIO-visit-1D1816?style=for-the-badge&labelColor=E39A7E)](https://portfolio-ten-nu-2uwm7xitch.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-connect-1D1816?style=for-the-badge&logo=linkedin&logoColor=E39A7E)](https://www.linkedin.com/in/manpreet-kaur-sandhu-bb8b58375/)
-[![Email](https://img.shields.io/badge/EMAIL-say%20hello-1D1816?style=for-the-badge&logo=gmail&logoColor=E39A7E)](mailto:kaurm08525@gmail.com)
+[![Portfolio](https://img.shields.io/badge/%E2%9C%A6%20PORTFOLIO-visit-2A0F2E?style=for-the-badge&labelColor=FF9D8F)](https://portfolio-ten-nu-2uwm7xitch.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-connect-2A0F2E?style=for-the-badge&logo=linkedin&logoColor=FF9D8F)](https://www.linkedin.com/in/manpreet-kaur-sandhu-bb8b58375/)
+[![Email](https://img.shields.io/badge/EMAIL-say%20hello-2A0F2E?style=for-the-badge&logo=gmail&logoColor=FF9D8F)](mailto:kaurm08525@gmail.com)
 
 </div>
 
@@ -129,30 +129,30 @@ A weather app, to-do list, quiz app, users manager and login form, each made to 
 ## 🧰 Tech stack
 
 <p>
-  <img src="https://img.shields.io/badge/React-1D1816?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
-  <img src="https://img.shields.io/badge/Node.js-1D1816?style=for-the-badge&logo=nodedotjs&logoColor=6CC24A" alt="Node.js">
-  <img src="https://img.shields.io/badge/Express-1D1816?style=for-the-badge&logo=express&logoColor=white" alt="Express">
-  <img src="https://img.shields.io/badge/MongoDB-1D1816?style=for-the-badge&logo=mongodb&logoColor=47A248" alt="MongoDB">
-  <img src="https://img.shields.io/badge/Socket.IO-1D1816?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.IO">
-  <img src="https://img.shields.io/badge/JWT-1D1816?style=for-the-badge&logo=jsonwebtokens&logoColor=E39A7E" alt="JWT">
-  <img src="https://img.shields.io/badge/Razorpay-1D1816?style=for-the-badge&logo=razorpay&logoColor=3395FF" alt="Razorpay">
-  <img src="https://img.shields.io/badge/Cloudinary-1D1816?style=for-the-badge&logo=cloudinary&logoColor=3448C5" alt="Cloudinary">
-  <img src="https://img.shields.io/badge/Leaflet-1D1816?style=for-the-badge&logo=leaflet&logoColor=199900" alt="Leaflet">
-  <img src="https://img.shields.io/badge/Gemini-1D1816?style=for-the-badge&logo=googlegemini&logoColor=8E75B2" alt="Google Gemini">
+  <img src="https://img.shields.io/badge/React-2A0F2E?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/Node.js-2A0F2E?style=for-the-badge&logo=nodedotjs&logoColor=6CC24A" alt="Node.js">
+  <img src="https://img.shields.io/badge/Express-2A0F2E?style=for-the-badge&logo=express&logoColor=white" alt="Express">
+  <img src="https://img.shields.io/badge/MongoDB-2A0F2E?style=for-the-badge&logo=mongodb&logoColor=47A248" alt="MongoDB">
+  <img src="https://img.shields.io/badge/Socket.IO-2A0F2E?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.IO">
+  <img src="https://img.shields.io/badge/JWT-2A0F2E?style=for-the-badge&logo=jsonwebtokens&logoColor=FF9D8F" alt="JWT">
+  <img src="https://img.shields.io/badge/Razorpay-2A0F2E?style=for-the-badge&logo=razorpay&logoColor=3395FF" alt="Razorpay">
+  <img src="https://img.shields.io/badge/Cloudinary-2A0F2E?style=for-the-badge&logo=cloudinary&logoColor=3448C5" alt="Cloudinary">
+  <img src="https://img.shields.io/badge/Leaflet-2A0F2E?style=for-the-badge&logo=leaflet&logoColor=199900" alt="Leaflet">
+  <img src="https://img.shields.io/badge/Gemini-2A0F2E?style=for-the-badge&logo=googlegemini&logoColor=8E75B2" alt="Google Gemini">
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/JavaScript-1D1816?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Python-1D1816?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python">
-  <img src="https://img.shields.io/badge/Java-1D1816?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java">
-  <img src="https://img.shields.io/badge/C++-1D1816?style=for-the-badge&logo=cplusplus&logoColor=00599C" alt="C++">
-  <img src="https://img.shields.io/badge/HTML5-1D1816?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1D1816?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3">
-  <img src="https://img.shields.io/badge/Git-1D1816?style=for-the-badge&logo=git&logoColor=F05032" alt="Git">
-  <img src="https://img.shields.io/badge/GitHub-1D1816?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  <img src="https://img.shields.io/badge/Postman-1D1816?style=for-the-badge&logo=postman&logoColor=FF6C37" alt="Postman">
-  <img src="https://img.shields.io/badge/Vercel-1D1816?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
-  <img src="https://img.shields.io/badge/Render-1D1816?style=for-the-badge&logo=render&logoColor=46E3B7" alt="Render">
+  <img src="https://img.shields.io/badge/JavaScript-2A0F2E?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Python-2A0F2E?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python">
+  <img src="https://img.shields.io/badge/Java-2A0F2E?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java">
+  <img src="https://img.shields.io/badge/C++-2A0F2E?style=for-the-badge&logo=cplusplus&logoColor=00599C" alt="C++">
+  <img src="https://img.shields.io/badge/HTML5-2A0F2E?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-2A0F2E?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3">
+  <img src="https://img.shields.io/badge/Git-2A0F2E?style=for-the-badge&logo=git&logoColor=F05032" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-2A0F2E?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  <img src="https://img.shields.io/badge/Postman-2A0F2E?style=for-the-badge&logo=postman&logoColor=FF6C37" alt="Postman">
+  <img src="https://img.shields.io/badge/Vercel-2A0F2E?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
+  <img src="https://img.shields.io/badge/Render-2A0F2E?style=for-the-badge&logo=render&logoColor=46E3B7" alt="Render">
 </p>
 
 ## 🌿 About me
@@ -163,12 +163,19 @@ A weather app, to-do list, quiz app, users manager and login form, each made to 
 - 🤝 Societal Intern at Udayan Care: 12 sessions across 20 schools, reaching 462 girls
 - 🗣️ I speak English, Hindi, Gujarati and Punjabi
 
+## 📊 GitHub stats
 
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=manpreetkaur80&show_icons=true&hide_border=true&bg_color=2A0F2E&title_color=FF9D8F&text_color=FFF1EC&icon_color=FF9D8F" alt="GitHub stats">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manpreetkaur80&layout=compact&hide_border=true&bg_color=2A0F2E&title_color=FF9D8F&text_color=FFF1EC" alt="Top languages">
+</p>
+
+---
 
 <div align="center">
 
 <sub>Thanks for stopping by. If you have an internship or a project in mind, I'd love to hear from you.</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:E39A7E,55:6B2F20,100:1D1816&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:FF7A6B,55:7A2155,100:2A0F2E&section=footer" width="100%" alt="" />
 
 </div>
