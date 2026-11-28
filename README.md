@@ -176,6 +176,6 @@ A weather app, to-do list, quiz app, users manager and login form, each made to 
 
 <sub>Thanks for stopping by. If you have an internship or a project in mind, I'd love to hear from you.</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:FF7A6B,55:7A2155,100:2A0F2E&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:fe218b,55:fed700,100:fe218b&section=footer" width="100%" alt="" />
 
 </div>
