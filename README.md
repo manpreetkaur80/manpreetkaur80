@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:fe218b,55:fed700,100:FF7A6B&text=Manpreet%20Kaur%20Sandhu&fontColor=0b132b&fontSize=52&fontAlignY=38&desc=Full-stack%20developer%20%C2%B7%20Ahmedabad%2C%20India&descSize=18&descAlignY=58&animation=fadeIn" alt="Manpreet Kaur Sandhu" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:fe218b,55:fed700,100:FF7A6B&text=Manpreet%20Kaur%20Sandhu&fontColor=3a506b&fontSize=52&fontAlignY=38&desc=Full-stack%20developer%20%C2%B7%20Ahmedabad%2C%20India&descSize=18&descAlignY=58&animation=fadeIn" alt="Manpreet Kaur Sandhu" width="100%" />
 
 <a href="https://portfolio-ten-nu-2uwm7xitch.vercel.app">
   <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=600&size=26&duration=3200&pause=900&color=FF9D8F&center=true&vCenter=true&width=700&lines=Full-stack+MERN+developer;Computer+engineering+student+in+Ahmedabad;Building+real-time%2C+payment+and+AI+powered+apps;Open+to+internships" alt="Typing intro" />
